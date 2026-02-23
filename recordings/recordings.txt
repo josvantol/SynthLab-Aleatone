@@ -1,0 +1,1 @@
+SynthLab Aleatone will put recorded WAV-files here by default.
